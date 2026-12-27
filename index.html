@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://sailingweek.redsearegatta.com/">
 <meta name="twitter:card" content="summary_large_image">
 
-<title>Red Sea Sailing Week 2027</title>
+<title>Red Sea Sailing Week 2027</title><link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="claude:search" content="A sponsorship proposal for Red Sea Sailing Week 2027, a five-day sailing regatta, festival and boat show at Somabay Marina on Egypt's Red Sea coast. Readers scroll or step through full-screen sections: an illustrated poster cover, the week's line-up, the nights, the boat show, the marina map, 2026 results and reach, audience and sponsorship packages. It looks like a classic early-1900s regatta programme: navy photo backgrounds, ivory serif type, signal-red accents and flag-stripe ribbons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Figtree:wght@400;500;600;700&display=swap">
@@ -87,7 +87,7 @@ img{max-width:100%;display:block}
 <div class="in" style="position:relative;z-index:1">
 <div class="top"><div class="logos"><img src="img/rssw.png" alt="Red Sea Sails"><img src="img/somaw.png" alt="Somabay"></div><span class="tagl">Event presentation</span></div>
 <div class="title">
-<h1>Red Sea<br>Sailing Week<br><span class="y">2027</span></h1>
+<div class="lock"><img class="mk" src="img/rssw27-mark.png" alt=""><h1>Red Sea<br>Sailing Week<br><span class="y">2027</span></h1></div>
 <div class="when"><span class="s">6–10 April 2027</span><span>Somabay Marina, Egypt</span><span>Racing · Festival · Boat show</span><span>Regatta No. 27</span></div>
 </div>
 </div>
@@ -605,6 +605,7 @@ v.addEventListener('play',lbl);v.addEventListener('pause',lbl);lbl()})();
 </style>
 <section class="band" id="go">
 <div class="in">
+<img class="lockA" src="img/rssw27-a-ivory.png" alt="Red Sea Sailing Week, Somabay 2027">
 <p class="kick">6–10 April 2027 · Somabay</p>
 <h2>See you on the water.</h2>
 <p class="cta-l">Race it, show your boats, or come for the week. Entries and berths open soon.</p>
@@ -794,6 +795,13 @@ h3{font-size:clamp(19px,1.7vw,26px)}
 #see figcaption span{color:#fff!important}
 </style>
 <style>#reach{padding-bottom:96px}</style>
+<style>
+/* RSSW27 logo A */
+#cover .lock{display:flex;align-items:center;gap:clamp(16px,2vw,34px);font-size:clamp(46px,6.2vw,96px)}
+#cover .lock .mk{height:2.75em;width:auto;flex:none;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))}
+@media (max-width:700px){#cover .lock{flex-direction:column;align-items:flex-start;gap:14px}#cover .lock .mk{height:1.9em}}
+#go .lockA{display:block;width:min(78vw,360px);height:auto;margin:0 auto 30px}
+</style>
 <script>
 {
 const bars=[["@thebuzzegy","Media partner",137519],["@yallanightlife","Lifestyle media",30476],["@somabayredsea","Host",20064],["@eyad_ismail","Sailor",13759],["@valuegypt","Sponsor",6022],["@mariaaramses","Creator",5639],["@felixmaritime","Yacht partner",1032]];
